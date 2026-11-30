@@ -1,0 +1,14 @@
+Verificado
+Encontrado em bom estado e funcional na vistoria presencial.
+
+- class="verificacao status-verificado"
+
+Não verificado
+Informado por terceiros ou usuários; aguarda vistoria técnica.
+
+- class="verificacao status-nao-verificado"
+
+Verificado - Com restrições
+Validado, mas apresenta falhas de conservação ou uso parcial.
+
+- class="verificacao status-restricoes"
