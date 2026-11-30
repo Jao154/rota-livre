@@ -1433,15 +1433,15 @@ html.alto-contraste :focus-visible {
 }
 
 .mz-recurso .status-verificado {
-    color: #16A34A;
+    color: #059669;
 }
 
 .mz-recurso .status-restricoes {
-    color: #DC2626; /* Âmbar escuro com contraste > 7:1 no fundo branco */
+    color: #D97706; /* Âmbar escuro com contraste > 7:1 no fundo branco #92400E */ 
 }
 
 .mz-recurso .status-nao-verificado {
-    color: #1B1B1B; /* Azul-acinzentado neutro com contraste > 6:1 */
+    color: #64748B; /* Azul-acinzentado neutro com contraste > 6:1 #52606D */
 }
 
 html.alto-contraste .mz-recurso .verificacao {
