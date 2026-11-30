@@ -208,7 +208,8 @@ CREATE TABLE validacao_ponto
     id_recurso     INT                         NOT NULL,
     id_validacao   INT                         NOT NULL,
     data_validacao DATE DEFAULT (CURRENT_DATE) NOT NULL,
-    resultado ENUM('VERIFICADO', 'NAO_VERIFICADO') NOT NULL DEFAULT ('NAO_VERIFICADO'),
+    resultado ENUM('VERIFICADO', 'VERIFICADO_COM_RESTRICOES' 'NAO_VERIFICADO') NOT NULL DEFAULT ('NAO_VERIFICADO'),
+    observacoes VARCHAR(500),
 
     CONSTRAINT pk_validacao_ponto
         PRIMARY KEY (id_ponto, id_recurso, id_validacao),
